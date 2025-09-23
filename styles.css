@@ -60,9 +60,13 @@ section{
     font-weight: 700;
 }
 
-.navbar a:hover,
-.navbar a.active{
-    color: var(--text-color);
+.navbar a {
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+    text-shadow: 0 0 10px var(--main-color), 0 0 20px var(--main-color);
 }
 
 #menu-icon{
